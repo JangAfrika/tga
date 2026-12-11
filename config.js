@@ -9,7 +9,7 @@
  *   The server also needs the service account (Script property FCM_SERVICE_ACCOUNT, see DEPLOY.md).
  */
 window.TGA_CONFIG = {
-  apiUrl: 'https://script.google.com/macros/s/AKfycbwmwULaf0kC34jGnqqQRmY8KZxI_Yq42nTuGafKerkXu54T5DTCVutln5Q1Ex6-i4Ha/exec',
+  apiUrl: 'https://script.google.com/macros/s/AKfycbx33U-DFWslF31jHOOrXzBgyVKgVVgAT5wnED206l6WTTnZQftmE3gARTsrDX6cZhCh/exec',
   appName: 'The Gambia Academy',
   googleClientId: '985953295183-9phpbs5vl22pn8hit8b5kh0d5ijo1lme.apps.googleusercontent.com',
   liveSeconds: 15,
